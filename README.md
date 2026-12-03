@@ -8,6 +8,7 @@ AI implementation lead in retail/FMCG · .NET and Python engineer · agentic eng
 
 I lead AI implementation at a retail/FMCG chain in Kazakhstan. The work is under NDA, so the cases below are anonymised:
 
+- **Procurement mailbox audit:** a 6-year archive of 109k emails. The AI selected and read about 22k emails about money with suppliers and built a register of 405 findings, each with a supporting quote. Independent AI reviewers removed 123 of them (duplicates, already paid, already offset), and 94% of the quotes were checked word for word against the source email. Result: potential supplier debts worth several hundred million tenge, handed to accounting for reconciliation. One person with AI did it in 4 working days.
 - **Discovery to roadmap:** interviews with 20+ departments, 12 hand-offs where data gets lost, and a 25-project AI roadmap approved by leadership.
 - **Customer complaints from 4 channels**, classified and routed to the right store (pilot): reaction time of 0.7 days instead of 25, a monthly summary in 11 minutes instead of 1–2 days, and 97.5% of complaints matched to the correct store.
 - **Invoice line matching:** 63k lines over two months. 88% can be matched with no manual work and no LLM, using existing codes and past decisions. Data and process come first, and AI goes only where it pays.
